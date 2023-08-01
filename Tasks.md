@@ -6,7 +6,7 @@ It is a service for universities and their academic communities that have the ne
 
 ![image](https://github.com/srestrep74/P1/assets/102838138/cdf945e2-cc10-4144-b8e8-2c0f18b96b79)
 
-# Product Planning
+# Project Planning
 
 ![image](https://github.com/srestrep74/P1/assets/102838138/4321feb8-2206-4d6c-8b12-eef11ed99f55)
 
