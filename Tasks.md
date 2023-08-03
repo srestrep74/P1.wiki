@@ -4,7 +4,7 @@ It is a service for universities and their academic communities that have the ne
 
 # Product Visioning
 
-![image](https://github.com/srestrep74/P1/assets/102838138/cdf945e2-cc10-4144-b8e8-2c0f18b96b79)
+![image](https://github.com/srestrep74/P1/assets/102838138/6a3531a1-f2cb-4a23-8573-d3de2cb7c6ea)
 
 # Project Planning
 
