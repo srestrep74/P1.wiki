@@ -1,0 +1,8 @@
+# Juan Manuel Gómez Piedrahita
+## Week July 27 - August 3
+
+### What am I going to do this week?
+During this week, I will dedicate myself to carrying out and clearly defining the problem that will be addressed by the project, as well I will search for information about the tools that we are going to use (DB, frameworks, IoT, etc.). For that purpose, I will follow some tasks from Sprint 0 properly, such as the Product Vision Board, Sprint Planning, and other activities as defining functional requirements, together with my team.
+
+### Is there some obstacle in the way?
+During this week, one of the main obstacles is to rightly define each component involved in solving the problem, such as the proposed solution, or the functional requirements for implementing this solution in the best possible way. Another obstacle for this week could be showing that our problem is something really meaningful and will be something useful.
