@@ -28,7 +28,8 @@ The fourth and final question, although similar to the second one, had a differe
 
 # Project Planning
 
-![image](https://github.com/srestrep74/P1/assets/102838138/4321feb8-2206-4d6c-8b12-eef11ed99f55)
+![image](https://github.com/srestrep74/P1/assets/102838138/f5850e6f-d677-4981-b1b0-9c1c1408c3aa)
+
 
 
 
