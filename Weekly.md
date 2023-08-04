@@ -16,3 +16,10 @@ During this week, I will dedicate myself to carrying out and clearly defining th
 
 ### Is there some obstacle in the way?
 During this week, one of the main obstacles is to rightly define each component involved in solving the problem, such as the proposed solution, or the functional requirements for implementing this solution in the best possible way. Another obstacle for this week could be showing that our problem is something really meaningful and will be something useful.
+
+# Miguel Angel Hoyos
+## Week July 27 - August 3
+#### What am I going to do this week?
+brr
+#### Is there some obstacle in the way ?
+brr
