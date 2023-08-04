@@ -20,6 +20,7 @@ During this week, one of the main obstacles is to rightly define each component 
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
 #### What am I going to do this week?
-brr
+During this week, I will dedicate myself to analyzing the problem we are going to work on and delimiting it to what we are going to do. In this line of thinking, I will contribute to the tasks we have as a team, which include the Product Vision Board, requirement definition, and other important tasks to start developing our idea.
+
 #### Is there some obstacle in the way ?
-brr
+The biggest obstacle I see will be the condensation of information and ideas. When starting to tackle a project, you wants to do everything, and it cannot be that way. Additionally, there is a lot of information about the items to fulfill, and I believe that organization will be a key factor
