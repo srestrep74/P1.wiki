@@ -5,8 +5,8 @@ The purpose of the software being developed is to create a web platform that add
 
 The reasons for developing this software are:
 
-- Facilitate informed decision-making
-- Enhance user experience
-- Optimize space utilization
-- Promote interaction and collaboration
-- Gather valuable data and analytics
+* Facilitate informed decision-making
+* Enhance user experience
+* Optimize space utilization
+* Promote interaction and collaboration
+* Gather valuable data and analytics
