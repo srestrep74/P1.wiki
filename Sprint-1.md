@@ -38,3 +38,16 @@ f) Memory: The software will utilize memory resources to store occupancy data, u
 g) Operations: The system will operate continuously to provide real-time occupancy information to users. It will update the occupancy status based on inputs from users and data from IoT devices.
 
 h) Site Adaptation Requirements: The "USpace" will be adaptable to different university campuses. It may require configuration settings to adjust the campus layout and information based on specific university requirements and preferences.
+
+### 1.3.2. Product Functions
+The "USpace" will have several major system capabilities that make it a valuable tool for users. It will provide real-time information on the occupancy status of different spaces within the campus, enabling users to make informed decisions on where to find available places for studying or working. The system will feature an interactive map, allowing users to easily visualize the occupancy of various spaces.
+
+Furthermore, the platform will encourage user engagement by allowing them to leave reviews and ratings for each space. This feature will foster a collaborative environment where students and users can share their experiences and opinions about different locations on the campus.
+
+One of the significant strengths of the system is its ability to collect and analyze data. The software will gather data on space occupancy and user interactions, providing valuable insights into space utilization patterns. This data-driven approach will enable administrators to make informed decisions on resource allocation, event planning, and overall campus optimization.
+
+The system will operate within specific conditions, being accessible through a web-based platform. It will integrate with Internet of Things (IoT) devices placed in the spaces to receive real-time occupancy data. The continuous data updates will ensure that users have the most current information at their disposal.
+
+Despite its numerous capabilities, the system will also face some constraints. To optimize performance, the software will carefully manage memory usage, handling occupancy data, user reviews, and ratings efficiently. Additionally, it will adhere to hardware and software interfaces to enable seamless communication with IoT devices and other integrated systems.
+
+The "USpace" with its real-time information, interactive map, user engagement features, and data analytics capabilities, will greatly enhance the campus experience for both students and administrators.
