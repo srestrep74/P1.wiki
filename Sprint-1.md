@@ -55,7 +55,7 @@ The "USpace" with its real-time information, interactive map, user engagement fe
 ### 1.3.3. User Characteristics
 The intended groups of users for the "University Space Occupancy System" are:
 
-1. University Staff: The primary users of the system will be staff of the university such as students, visitors, teachers, etc. They will vary in educational levels, ranging from undergraduates to postgraduates. Some students may have limited technical expertise, while others may be more technologically savvy. The system's user interface should be intuitive and user-friendly to accommodate users with diverse technical backgrounds.
+1. University Staff: The primary users of the system will be staff of the university such as students, visitors, teachers, etc. . Some students may have limited technical expertise, while others may be more technologically savy. The system's user interface should be intuitive and user-friendly to accommodate users with diverse technical backgrounds.
 
 2. Administrators: University administrators and facility managers will use the data analytics feature of the system. They are likely to have higher technical expertise and data analysis skills. The system should provide robust and insightful data visualization tools to cater to their specific needs.
 
