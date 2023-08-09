@@ -4,7 +4,7 @@
 
 During this week, I will dedicate myself to carrying out and clearly defining the problem that will be addressed by the project. With this in mind, I will follow some tasks that comprise Sprint 0, such as the Product Vision Board and the Sprint Planning, together with my team.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 
 During this week, one of the main obstacles is to effectively define many of the components involved in solving the identified problem, such as information gathering, the proposed solution, and the requirements for implementing this solution in the best possible way.
 
@@ -17,24 +17,35 @@ During this week, I will dedicate myself to carrying out and clearly defining th
 #### Is there some obstacle in the way?
 During this week, one of the main obstacles is to rightly define each component involved in solving the problem, such as the proposed solution, or the functional requirements for implementing this solution in the best possible way. Another obstacle for this week could be showing that our problem is something really meaningful and will be something useful.
 
+## Week August 4 - August 8
+
+#### What did I do last week?
+Last week I collaborated in the development of our project planning. I finished defining the ideas and helped in the development of the performance requirements, usability requirements, logical database requirements, and domain model, as well as sorting out the functional requirements using the MoScoW technique with my team. In addition, I finished with the code to connect our Arduino to Ubidots, as well as started implementing the models inside the Django applications.
+
+#### What am I going to do this week?
+During this week, I will dedicate myself to finishing Deliverable 1 together with my team. On the other hand, I will finish defining all the models we need in our project. Finally, I will help to test and integrate everything into the system.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
 #### What am I going to do this week?
-During this week, I will dedicate myself to analyzing the problem we are going to work on and delimiting it to what we are going to do. In this line of thinking, I will contribute to the tasks we have as a team, which include the Product Vision Board, requirement definition,information gathering (to demonstrate the existence of our issue) through a survey and analysis of the collected data, and other important tasks to start developing our idea.
+During this week, I will dedicate myself to analyzing the problem we are going to work on and delimiting it to what we are going to do. In this line of thinking, I will contribute to the tasks we have as a team, which include the Product Vision Board, requirement definition, information gathering (to demonstrate the existence of our issue) through a survey and analysis of the collected data, and other important tasks to start developing our idea.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 The biggest obstacle I see will be the condensation of information and ideas. When starting to tackle a project, you wants to do everything, and it cannot be that way. Additionally, there is a lot of information about the items to fulfill, and I believe that organization will be a key factor
 
 # Miguel Angel Hoyos
-## Week August 4 - August 11
+## Week August 4 - August 8
 
-### What did I do last week?
-Last week I helped with the development of our project's planning. I finished defining ideas and assisted in developing the design constraints, external interfaces an performance requirements, as well as in classifying the functional requirements using the Moscow technique with my team. Additionally, I progressed with the code for connecting to the Ubidots API and supported my colleagues in various tasks.
+#### What did I do last week?
+Last week I helped with the development of our project's planning. I finished defining ideas and assisted in developing the design constraints, external interfaces, and performance requirements, as well as in classifying the functional requirements using the Moscow technique with my team. Additionally, I progressed with the code for connecting to the Ubidots API and supported my colleagues in various tasks.
 
 #### What am I going to do this week?
 
 During this week, I will dedicate myself to finishing Deliverable 1. I will assist in testing and integrating the API with the map interface, so that it can handle at least 2 devices simultaneously. I will also start gathering information about the spaces at the university to later add them to the application."
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
