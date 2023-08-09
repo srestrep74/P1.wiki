@@ -24,3 +24,17 @@ During this week, I will dedicate myself to analyzing the problem we are going t
 
 #### Is there some obstacle in the way ?
 The biggest obstacle I see will be the condensation of information and ideas. When starting to tackle a project, you wants to do everything, and it cannot be that way. Additionally, there is a lot of information about the items to fulfill, and I believe that organization will be a key factor
+
+# Miguel Angel Hoyos
+## Week August 4 - August 11
+
+### What did I do last week?
+Last week I helped with the development of our project's planning. I finished defining ideas and assisted in developing the design constraints, external interfaces an performance requirements, as well as in classifying the functional requirements using the Moscow technique with my team. Additionally, I progressed with the code for connecting to the Ubidots API and supported my colleagues in various tasks.
+
+#### What am I going to do this week?
+
+During this week, I will dedicate myself to finishing Deliverable 1. I will assist in testing and integrating the API with the map interface, so that it can handle at least 2 devices simultaneously. I will also start gathering information about the spaces at the university to later add them to the application."
+
+#### Is there some obstacle in the way ?
+
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
