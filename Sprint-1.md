@@ -87,7 +87,7 @@ The intended groups of users for the "University Space Occupancy System" are:
 
 - **StreetOpenMap Integration**
     - Description: This interface integrates the StreetOpenMap API to display the map of the university campus to users.
-    - Destination of Output: Main page showed to the users.
+    - Destination of Output: Main page shown to the users.
     - Valid Range: Latitude and longitude within the campus area
     - Units of Measure: Degrees (latitude and longitude)
     - Timing: Real-time for user interactions
@@ -99,3 +99,61 @@ The intended groups of users for the "University Space Occupancy System" are:
     - End Messages: None
 
 ## 3. 2. Functions
+
+## 3. 3. Usability requirements
+RU1 - The system should provide a responsive design to handle multiple screen sizes.
+
+RU2 - The system should provide an interface usable by all audiences at the university (students, employees, visitants, etc.).
+
+RU3 - The system should provide visual feedback for user actions, such as button clicks or form submissions.
+
+RU4 - The system should provide a menu to the user, where he can find all spaces inside the campus.
+
+## 3. 4. Performance requirements
+RP1 - The system should process and update occupancy data on the web page within 6-9 seconds of receiving the button press from the visitor, ensuring real-time information for other users.
+
+RP2 - The system should support a minimum of 50 terminals (button devices) placed across the campus to capture occupancy/vacancy data.
+
+RP3 - The system should be able to support at least 500 simultaneous users accessing the real-time occupancy data on the web page.
+
+RP4 - The system must have the capacity to store and manage space occupancy data for at least 12 months, enabling historical analysis and trend reporting for campus analysis and planning purposes.
+
+RP5 - The system must be capable of supporting at least 1000 registered users simultaneously on the web page to view real-time space occupancy.
+
+RP6 - The system must have a 95% uptime during normal operating hours, ensuring that users can access real-time information without frequent interruptions.
+
+RP7 - The system should respond to user interactions within 1 second to ensure a seamless and responsive user experience.
+
+RP8 - During peak usage times, the average page load time shall not exceed 3 seconds to prevent user frustration.
+
+## 3. 5. Logical database requirements
+RL1 - The database must ensure the accuracy, consistency, and validity of the data it stores. This involves defining constraints and rules that prevent the insertion of invalid data and maintain data integrity.
+
+RL2 - The database must provide efficient and reliable access to data, allowing it to create reports and data analytics in an efficient way.
+
+RL3 - The database should adhere to normalization rules to eliminate data redundancy and improve data integrity.
+
+RL4 - The database should support the generation of reports based on the stored data, allowing administrators to analyze and present information.
+
+RL5 - The database must meet performance requirements, ensuring that data retrieval and manipulation operations are executed efficiently, even under heavy loads.
+
+RL6 - The system should be required to save all data in Clever Cloud (MySQL).
+
+RL7 - The database should support streaming data to update the spaces' information in real-time.
+
+RL8 - The system should just allow a unique account for each user.
+
+RL9 - The system should provide different information depending on the type of user (admin or normal user).
+
+RL10 - The system should allow the user to create reminders only if the user is inside the database.
+
+## 3. 6. Design constraints
+The system should be designed to use a relational database, preferably MySQL, for data storage and management.
+
+The system should be developed using the Django framework to ensure a coherent and efficient code structure.
+
+The system should be designed as a web application, allowing users to access and manage information through standard web browsers.
+
+The system should be capable of integrating IoT devices that transmit information when a user presses a button. The platform should be able to receive, process, and display this data effectively.
+
+The system must be capable of performing its procedures in real time, ensuring that users receive accurate and up-to-date information promptly.
