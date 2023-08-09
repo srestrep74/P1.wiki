@@ -36,7 +36,6 @@ During this week, I will dedicate myself to analyzing the problem we are going t
 #### Is there some obstacle in the way?
 The biggest obstacle I see will be the condensation of information and ideas. When starting to tackle a project, you wants to do everything, and it cannot be that way. Additionally, there is a lot of information about the items to fulfill, and I believe that organization will be a key factor
 
-# Miguel Angel Hoyos
 ## Week August 4 - August 8
 
 #### What did I do last week?
