@@ -59,3 +59,43 @@ The intended groups of users for the "University Space Occupancy System" are:
 
 2. Administrators: University administrators and facility managers will use the data analytics feature of the system. They are likely to have higher technical expertise and data analysis skills. The system should provide robust and insightful data visualization tools to cater to their specific needs.
 
+## 1.4. Definitions
+- User: Student, employee, administrator, or any person (including visitors) on campus using SpacesU.
+- Administrator: An employee of the university has permission to disable or available spaces, as well as to view reports and statistics.
+- Spaces: Sites within the university that users can use for various activities such as playing, eating, resting, etc.
+- Frameworks: are tools that help developers build apps, websites, and digital systems. Since they function as blueprints for these different projects, frameworks can help programmers, developers, and coders conduct tasks more effectively.
+- API: API stands for application programming interface, which is a set of definitions and protocols for building and integrating application software.
+- Occupied_spaces: This is a space within the university that is marked as occupied when a user presses the bottom at that location.
+- Reminder: If a user wants to know if a specific space is available at a specific hour he could set a reminder that notify the user (via email) of the occupation of the space at that hour.
+- Reminder: If a user wants to know if a specific space is available at a specific hour he could set a reminder that notify the user (via email) of the occupation of the space at that hour.
+
+# 2. References
+
+# 3. Specific requirements
+## 3. 1. External interfaces
+- **IoT Device Interface**
+    - Description: This interface is responsible for receiving occupancy/vacancy information from IoT devices placed in different spaces on the campus.
+    - Source of Input: IoT devices with physical buttons (occupied: 1, vacant: 0)
+    - Valid Range: 0 or 1
+    - Units of Measure: None
+    - Timing: Real-time on button press
+    - Relationships: It's related to the output of space availability that will be displayed to the user.
+    - Data Formats: Digital signal (0 or 1)
+    - Command Formats: API requests for reading the devices and the state of the spaces.
+    - End Messages: None
+
+
+- **StreetOpenMap Integration**
+    - Description: This interface integrates the StreetOpenMap API to display the map of the university campus to users.
+    - Destination of Output: Main page showed to the users.
+    - Valid Range: Latitude and longitude within the campus area
+    - Units of Measure: Degrees (latitude and longitude)
+    - Timing: Real-time for user interactions
+    - Relationships: Linked to Web Application Interface
+    - Screen Formats: Map visualization with overlays
+    - Window Formats: Campus map section within the web application
+    - Data Formats: Geojson
+    - Command Formats: API requests for map display
+    - End Messages: None
+
+## 3. 2. Functions
