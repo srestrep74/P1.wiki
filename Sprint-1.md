@@ -99,6 +99,44 @@ The intended groups of users for the "University Space Occupancy System" are:
     - End Messages: None
 
 ## 3. 2. Functions
+RF1 - If a user is authenticated, the system shall display an interactive map of the university, where the user can navigate and view the different spaces of the campus with his respective occupation. 
+ 
+RF2 - If there are available or unavailable spaces in the university, the system’s map shall display them in real-time  using blue color or red color respectively.
+
+RF3 - The system shall provide the user with the ability to notify that he is using/vacating a space through an IoT  button located at the user’s specific location in real time.
+
+RF4 - The system should save a register of the occupation of a space over time, saving start and finish hour, date and location.
+
+RF5 - The system should provide the user with the ability to filter and search for specific available spaces in the university in real time.
+
+RF6 - The system could provide the user with the ability to set up notifications about the availability  of places that he wants to use in a specific hour.
+
+RF7 - The system could send a notification to the user if the space  he has assigned is available via email.
+
+RF8 - The system could provide the user with the ability to reserve a space via form, specifying the space, hour,date and email to receive the reminder.
+
+RF9 - The system should provide to the admin in real-time numerical data related to the most utilized spaces and average peak hours within the university.
+
+RF10 - The system should allow the admin to filter data and charts based on a specific space to analyze its occupancy in detail.
+
+RF11 - The system should display to the admin a line graph of the relationship of the occupancy over time across the university.
+
+RF12 - The system should provide the admin with the ability to generate and download a report with the analysis of the data.
+
+RF13 - After the user leaves the place, the system could provide the user with the ability to rate the experience in that place and save these rates in a database.
+
+RF14 - The system could provide the user with the ability to write comments about the place he has visited and save these comments in a database.
+ 
+RF15 - The system could display for each space, the comments about it and their rating in real time.
+
+RF16 - The system should provide detailed information about the spaces for the users
+
+RF17 - The system should provide the admins with the ability to create an space
+
+RF18 - The system should provide the admins with the ability to delete an space
+
+RF19 - The system should provide the admins with the ability to update an space
+
 
 ## 3. 3. Usability requirements
 RU1 - The system should provide a responsive design to handle multiple screen sizes.
