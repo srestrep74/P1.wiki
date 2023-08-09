@@ -8,6 +8,17 @@ During this week, I will dedicate myself to carrying out and clearly defining th
 
 During this week, one of the main obstacles is to effectively define many of the components involved in solving the identified problem, such as information gathering, the proposed solution, and the requirements for implementing this solution in the best possible way.
 
+## Week August 4 - August 8
+
+#### What did I do last week ?
+During the past week, functional requirements were defined for the software product being developed. In addition, other types of requirements such as database, performance, etc., were also defined. On the other hand, research began regarding the development of the initial functional requirements, seeking technologies that would enable the facilitation of their development.
+
+#### What am I going to do this week ?
+During this week, I will focus on completing Deliverable 1 by creating the video for the first submission. Additionally, the Sprint Backlog will be created, and integration of the developed work will take place, which will be discussed with the team.
+
+#### Is there some obstacle in the way ?
+One of the main obstacles so far has been the development time. Although for this first delivery, we don't need to have a complete product, it's important to have at least some of the initial functional requirements.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
