@@ -4,7 +4,7 @@
 [[images/models_code.png]]
 
 ## Data
-[[images/data.png]]
+[[images/admin_site.png]]
 
 ## Elements listed on the project page
-[[images/admin_site.png]]
+[[images/data.png]]
