@@ -71,6 +71,11 @@ The intended groups of users for the "University Space Occupancy System" are:
 
 # 2. References
 
+[[images/app.jpeg]]
+[[images/app_1.jpeg]]
+[[images/app_2.jpeg]]
+[[images/app_3.jpeg]]
+
 # 3. Specific requirements
 ## 3. 1. External interfaces
 - **IoT Device Interface**
