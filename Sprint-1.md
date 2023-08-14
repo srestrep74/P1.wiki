@@ -165,6 +165,7 @@ RP7 - The system should respond to user interactions within 1 second to ensure a
 RP8 - During peak usage times, the average page load time shall not exceed 3 seconds to prevent user frustration.
 
 ## 3. 5. Logical database requirements
+
 RL1 - The database must ensure the accuracy, consistency, and validity of the data it stores. This involves defining constraints and rules that prevent the insertion of invalid data and maintain data integrity.
 
 RL2 - The database must provide efficient and reliable access to data, allowing it to create reports and data analytics in an efficient way.
@@ -184,6 +185,10 @@ RL8 - The system should just allow a unique account for each user.
 RL9 - The system should provide different information depending on the type of user (admin or normal user).
 
 RL10 - The system should allow the user to create reminders only if the user is inside the database.
+
+### Schema
+
+[[images/db.png]]
 
 ## 3. 6. Design constraints
 The system should be designed to use a relational database, preferably MySQL, for data storage and management.
