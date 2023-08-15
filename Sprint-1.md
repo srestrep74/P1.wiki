@@ -70,11 +70,38 @@ The intended groups of users for the "University Space Occupancy System" are:
 - Reminder: If a user wants to know if a specific space is available at a specific hour he could set a reminder that notify the user (via email) of the occupation of the space at that hour.
 
 # 2. References
+## 2.1. Library space reservation system at EAFIT University
+This system is provided by the university in order to book study spaces in the library (floors 1, 2, and 3). Additionally, it displays real-time space availability. It has been in operation since 2012, and the process for making a reservation is as follows:
 
+### Log into the web application (using institutional credentials).
 [[images/app.jpeg]]
+
+### Viewing available spaces.
 [[images/app_1.jpeg]]
+
+### Selection of the desired space along with its specifications.
 [[images/app_2.jpeg]]
+
+### Notification of confirmed reservation (Additionally, an email with reservation information is sent).
 [[images/app_3.jpeg]]
+
+If you want to learn more about the system, you can visit Ball State University Libraries. Copyright (C) 2012 Ball State University Libraries, its developers.
+
+## 2.2. Space occupancy system at the University of Malaga
+
+"In the present invention, the system, in addition to indicating available spaces, is capable of remotely proceeding with online reservations through mobile devices of potential users (primarily smartphones), and allows on-site real-time occupancy management."
+
+Despite not delving deeply into its implementation, they mention that their main focus is on 'real-time space occupancy management, and more particularly, on space reservation management and monitoring of their availability.
+
+If you wish to obtain more information about this system, you can contact its developers at the following link:
+
+https://umapatent.uma.es/es/patent/nuevo-sistema-de-gestion-de-ocupacion-de-espa679/
+
+## 2.3 DINYCON
+
+This system allows real-time control of occupancy within an establishment, providing security personnel and visitors with occupancy information through occupancy monitors, the internet, and a mobile app. The system employs high-precision sensors (with accuracy exceeding 97%) to ensure its reliability. It appears to have originated as a response to the recent Covid-19 pandemic, as its description emphasizes user safety across various spaces.
+
+It offers analysis using AI algorithms and sends alerts to administrators when there is excessive occupancy in a specific area. The system utilizes automatic sensors, as demonstrated in their webpage video, thereby reducing potential human errors and enhancing monitoring efficiency. The system is based in Spain, and although they do not provide detailed cost information, indications suggest that pricing is personalized and contingent upon the monitored area's size and the number of sensors.
 
 # 3. Specific requirements
 ## 3. 1. External interfaces
