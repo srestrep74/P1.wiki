@@ -103,6 +103,10 @@ This system allows real-time control of occupancy within an establishment, provi
 
 It offers analysis using AI algorithms and sends alerts to administrators when there is excessive occupancy in a specific area. The system utilizes automatic sensors, as demonstrated in their webpage video, thereby reducing potential human errors and enhancing monitoring efficiency. The system is based in Spain, and although they do not provide detailed cost information, indications suggest that pricing is personalized and contingent upon the monitored area's size and the number of sensors.
 
+If you wish to obtain more information about this system, you can contact its developers at the following link:
+
+https://www.dinycon.com/es/soluciones/control-de-aforo
+
 # 3. Specific requirements
 ## 3. 1. External interfaces
 - **IoT Device Interface**
