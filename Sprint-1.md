@@ -67,7 +67,6 @@ The intended groups of users for the "University Space Occupancy System" are:
 - API: API stands for application programming interface, which is a set of definitions and protocols for building and integrating application software.
 - Occupied_spaces: This is a space within the university that is marked as occupied when a user presses the bottom at that location.
 - Reminder: If a user wants to know if a specific space is available at a specific hour he could set a reminder that notify the user (via email) of the occupation of the space at that hour.
-- Reminder: If a user wants to know if a specific space is available at a specific hour he could set a reminder that notify the user (via email) of the occupation of the space at that hour.
 
 # 2. References
 ## 2.1. Library space reservation system at EAFIT University
