@@ -134,7 +134,7 @@ https://www.dinycon.com/es/soluciones/control-de-aforo
     - End Messages: None
 
 ## 3. 2. Functions
-RF1 - If a user is authenticated, the system shall display an interactive map of the university, where the user can navigate and view the different spaces of the campus with his respective occupation. 
+RF1 - The system shall display an interactive map of the university, where the user can navigate and view the different spaces of the campus with his respective occupation. 
  
 RF2 - If there are available or unavailable spaces in the university, the system’s map shall display them in real-time using blue color or red color respectively.
 
