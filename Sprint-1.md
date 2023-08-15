@@ -182,6 +182,12 @@ RU3 - The system should provide visual feedback for user actions, such as button
 
 RU4 - The system should provide a menu to the user, where he can find all spaces inside the campus.
 
+RU5 - The system should maintain consistent navigation and layout elements across different sections to enhance user familiarity and ease of use.
+
+RU6 - The system should offer search functionality that allows users to easily find specific information, spaces, or resources within the campus.
+
+RU7 - The system should support various input methods (keyboard, mouse, and touch) to accommodate different user preferences and accessibility needs.
+
 ## 3. 4. Performance requirements
 RP1 - The system should process and update occupancy data on the web page within 6-9 seconds of receiving the button press from the visitor, ensuring real-time information for other users.
 
