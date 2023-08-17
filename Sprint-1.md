@@ -120,8 +120,8 @@ https://www.dinycon.com/es/soluciones/control-de-aforo
     - End Messages: None
 
 
-- **StreetOpenMap Integration**
-    - Description: This interface integrates the StreetOpenMap API to display the map of the university campus to users.
+- **Leaflet Integration**
+    - Description: This interface integrates the Leaflet API to display the map of the university campus to users.
     - Destination of Output: Main page shown to the users.
     - Valid Range: Latitude and longitude within the campus area
     - Units of Measure: Degrees (latitude and longitude)
