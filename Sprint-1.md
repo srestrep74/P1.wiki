@@ -60,11 +60,6 @@ The intended groups of users for the "University Space Occupancy System" are:
 2. Administrators: University administrators and facility managers will use the data analytics feature of the system. They are likely to have higher technical expertise and data analysis skills. The system should provide robust and insightful data visualization tools to cater to their specific needs.
 
 ### 1.3.4. Limitations
-
-Definitivamente, con la descripción proporcionada de tu proyecto "USpace", puedes responder a la pregunta sobre las limitaciones de la siguiente manera:
-
-1.3.4. Limitations
-
 a) Regulatory policies: There may be legal and privacy regulations governing the collection, storage, and usage of user data, especially since the system involves personal information, user reviews, and ratings. Compliance with these regulations is essential to ensure data protection and user privacy.
 
 b) Hardware limitations: The operation of IoT devices attached to each location may be subject to hardware limitations, such as signal range, battery life, and connectivity stability. These factors could impact real-time data transmission and accuracy.
