@@ -19,6 +19,17 @@ During this week, I will focus on completing Deliverable 1 by creating the video
 #### Is there some obstacle in the way ?
 One of the main obstacles so far has been the development time. Although for this first delivery, we don't need to have a complete product, it's important to have at least some of the initial functional requirements.
 
+## Week August 10 - August 17
+
+#### What did I do last week ?
+During the past week, I was working on developing the interface component of the map that will display the application. For this purpose, I utilized the Leaflet API, which allows me to showcase the map. Additionally, based on the API developed by other colleagues that connects with Ubidots, I was able to render markers on the map indicating which locations were occupied and which ones were not, using this data.
+
+#### What am I going to do this week ?
+During this week, I will continue with the project development, specifically focusing on the map visualization and user interface design aspects.
+
+#### Is there some obstacle in the way ?
+So far, there have been no obstacles in the development of the tasks completed.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
