@@ -26,7 +26,7 @@ The fourth and final question, although similar to the second one, had a differe
 
 # Moscow
 
-![image](https://github.com/srestrep74/P1/assets/102838138/19ef6b25-3c85-41ec-bc12-b38e4182f2ed)
+![image](https://github.com/srestrep74/P1/assets/102838138/89c5ae95-8e83-4230-bc0a-1e76f44d4b30)
 
 # Domain model
 
