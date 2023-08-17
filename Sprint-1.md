@@ -154,25 +154,25 @@ RF9 - The system should display to the admin a line graph of the relationship of
 
 RF10 - The system should provide the admin with the ability to generate and download a report with the analysis of the data.
 
-RF11 - The system should provide detailed information about the spaces for the users.
+RF11 - The system should provide the admin with the ability to manage the spaces from the university
 
-RF12 - The system should provide the admins with the ability to create a space.
+RF12 - The system could provide the user with the ability to set up notifications about the availability of places that he wants to use at a specific hour.
 
-RF13 - The system should provide the admins with the ability to delete a space.
+RF13 - The system could send a notification to the user if the space he has assigned is available via email.
 
-RF14 - The system should provide the admins with the ability to update a space.
+RF14 - After the user leaves the place, the system could provide the user with the ability to rate the experience in that place and save these rates in a database.
 
-RF15 - The system could provide the user with the ability to set up notifications about the availability of places that he wants to use at a specific hour.
-
-RF16 - The system could send a notification to the user if the space he has assigned is available via email.
-
-RF17 - The system could provide the user with the ability to reserve a space via form, specifying the space, hour, date, and email to receive the reminder.
-
-RF18 - After the user leaves the place, the system could provide the user with the ability to rate the experience in that place and save these rates in a database.
-
-RF19 - The system could provide the user with the ability to write comments about the place he has visited and save these comments in a database.
+RF15 - The system could provide the user with the ability to write comments about the place he has visited and save these comments in a database.
  
-RF20 - The system could display for each space, the comments about it, and their rating in real-time.
+RF16 - The system could display for each space, the comments about it, and their rating in real-time.
+
+RF17 - The system could provide detailed information about the spaces for the users.
+
+RF18 - The system should provide a registration process that allows both users and administrator to create their accounts by providing necessary information like email and a password.
+
+RF19 - The system should enable both users and administrator to securely log into their accounts with appropriate authentication.
+
+RF20 - The system could allow users to make reservations for available spaces.
 
 ## 3. 3. Usability requirements
 RU1 - The system should provide a responsive design to handle multiple screen sizes.
