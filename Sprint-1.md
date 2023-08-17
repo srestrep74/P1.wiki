@@ -59,6 +59,34 @@ The intended groups of users for the "University Space Occupancy System" are:
 
 2. Administrators: University administrators and facility managers will use the data analytics feature of the system. They are likely to have higher technical expertise and data analysis skills. The system should provide robust and insightful data visualization tools to cater to their specific needs.
 
+### 1.3.4. Limitations
+
+Definitivamente, con la descripción proporcionada de tu proyecto "USpace", puedes responder a la pregunta sobre las limitaciones de la siguiente manera:
+
+1.3.4. Limitations
+
+a) Regulatory policies: There may be legal and privacy regulations governing the collection, storage, and usage of user data, especially since the system involves personal information, user reviews, and ratings. Compliance with these regulations is essential to ensure data protection and user privacy.
+
+b) Hardware limitations: The operation of IoT devices attached to each location may be subject to hardware limitations, such as signal range, battery life, and connectivity stability. These factors could impact real-time data transmission and accuracy.
+
+c) Interfaces to other applications: The system's integration with Ubidots API and other potential interfaces must be well-designed and properly maintained to ensure seamless communication between different components.
+
+d) Parallel operation: The concurrent operation of multiple IoT devices and users accessing the platform in real-time could impact the system's responsiveness and performance during peak usage.
+
+e) Audit functions: Implementing comprehensive auditing functionalities to track user interactions, reviews, and changes within the system requires careful design to avoid excessive data storage and potential performance issues.
+
+f) Control functions: Managing real-time occupancy updates and maintaining data consistency between the IoT devices, user interactions, and the map interface necessitates robust control mechanisms and synchronization.
+
+g) Signal handshake protocols: Proper implementation of signal handshake protocols is crucial for accurate detection of space occupancy. Any issues with signal transmission or protocol synchronization could lead to incorrect occupancy information.
+
+h) Quality requirements: The system must meet quality standards regarding data accuracy, real-time updates, and user experience. High reliability is necessary to ensure that users and administrators can make informed decisions based on trustworthy data.
+
+i) Criticality of the application: Given that the platform impacts users' access to campus spaces, ensuring the system's stability and availability is critical to prevent disruptions in daily campus activities.
+
+j) Safety and security considerations: Security measures are essential to protect user data, prevent unauthorized access, and ensure the integrity of the system. Additionally, the system should not compromise the physical safety of users relying on real-time occupancy information.
+
+k) Physical/mental considerations: The user interface design should prioritize accessibility for users with varying physical and cognitive abilities, ensuring inclusivity and usability for all members of the university community.
+
 ## 1.4. Definitions
 - User: Student, employee, administrator, or any person (including visitors) on campus using SpacesU.
 - Administrator: An employee of the university has permission to disable or available spaces, as well as to view reports and statistics.
