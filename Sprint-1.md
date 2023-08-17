@@ -242,3 +242,7 @@ The system should be designed as a web application, allowing users to access and
 The system should be capable of integrating IoT devices that transmit information when a user presses a button. The platform should be able to receive, process, and display this data effectively.
 
 The system must be capable of performing its procedures in real time, ensuring that users receive accurate and up-to-date information promptly.
+
+# 4.Video
+
+Link : https://clipchamp.com/watch/cMquBYFu9b7
