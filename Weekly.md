@@ -81,3 +81,15 @@ During this week, I will dedicate myself to finishing Deliverable 1. I will assi
 #### Is there some obstacle in the way?
 
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week August 9 - August 16
+
+#### What did I do last week?
+Last week, I took on the task of testing the proper usage of the Ubidtos API and its corresponding integration into the project, in order to gather the necessary information and link it with the user interface. Additionally, I completed defining the missing references in our project's description and outlined what essential data should be presented in the data analysis module.
+
+
+#### What am I going to do this week?
+Throughout this week, I will be working on planning for the upcoming sprint with my colleagues, as well as providing feedback on the just-concluded sprint.
+
+#### Is there some obstacle in the way?
+I see time as a potential obstacle ahead. There are many academic responsibilities in these weeks that could make things a bit complicated; however, it's not a cause for concern.
