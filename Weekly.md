@@ -13,21 +13,21 @@ During this week, one of the main obstacles is to effectively define many of the
 #### What did I do last week ?
 During the past week, functional requirements were defined for the software product being developed. In addition, other types of requirements such as database, performance, etc., were also defined. On the other hand, research began regarding the development of the initial functional requirements, seeking technologies that would enable the facilitation of their development.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 During this week, I will focus on completing Deliverable 1 by creating the video for the first submission. Additionally, the Sprint Backlog will be created, and integration of the developed work will take place, which will be discussed with the team.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 One of the main obstacles so far has been the development time. Although for this first delivery, we don't need to have a complete product, it's important to have at least some of the initial functional requirements.
 
-## Week August 10 - August 17
+## Week August 9 - August 16
 
-#### What did I do last week ?
+#### What did I do last week?
 During the past week, I was working on developing the interface component of the map that will display the application. For this purpose, I utilized the Leaflet API, which allows me to showcase the map. Additionally, based on the API developed by other colleagues that connects with Ubidots, I was able to render markers on the map indicating which locations were occupied and which ones were not, using this data.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 During this week, I will continue with the project development, specifically focusing on the map visualization and user interface design aspects.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 So far, there have been no obstacles in the development of the tasks completed.
 
 # Juan Manuel Gómez Piedrahita
@@ -49,6 +49,17 @@ During this week, I will dedicate myself to finishing Deliverable 1 together wit
 
 #### Is there some obstacle in the way?
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week August 9 - August 16
+
+#### What did I do last week?
+Last week I was finishing some tasks such as high-level diagram, and domain model. As well, I worked on Workshop 1 (group part), creating the view and inserting the data. Finally, I did the integration and testing of the project with my colleagues, merging all branches and refining details for the last week of this sprint.
+
+#### What am I going to do this week?
+During this week, I'm going to start defining my jobs for the new sprint and start working on it, where I'm going to focus on the Data Analytics module and the views for the user.
+
+#### Is there some obstacle in the way?
+This week we face some failures at the moment that we start the merge among all the branches, but we finally overcome it.
 
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
