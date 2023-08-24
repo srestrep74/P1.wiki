@@ -30,6 +30,17 @@ During this week, I will continue with the project development, specifically foc
 #### Is there some obstacle in the way?
 So far, there have been no obstacles in the development of the tasks completed.
 
+##Week August 17 - August 23
+
+####What did I do last week?
+During the past week, I was involved in integrating the responsibilities of each team member regarding the project. One of these responsibilities was to display real-time data on the map, along with the consumption of the necessary APIs for this purpose.
+
+####What am I going to do this week ?
+During this week, I will be focusing on fulfilling the requirements for Sprint 2. This entails developing the functionality to display real-time spaces on the application's map, as well as providing users with information about these spaces. This will enhance the user experience when navigating the map and checking the availability of these spaces.
+
+####Is there some obstacle in the way ?
+One of the main challenges this week was to display real-time occupancy data for the spaces. In other words, if data was updated, it required a page reload to see these updated details on the map. Therefore, the biggest hurdle was to explore tools that would allow me to achieve this dynamically and present this real-time data in a way that users wouldn't need to refresh the application to obtain accurate information.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
