@@ -104,3 +104,15 @@ Throughout this week, I will be working on planning for the upcoming sprint with
 
 #### Is there some obstacle in the way?
 I see time as a potential obstacle ahead. There are many academic responsibilities in these weeks that could make things a bit complicated; however, it's not a cause for concern.
+
+## Week August 17 - August 23
+
+#### What did I do last week?
+Last week, I took charge of supporting the testing and integration process of API consumption. Additionally, I designed the pitch for the presentation and finalized details for delivery 1.
+
+#### What am I going to do this week ?
+Throughout this week, I will define the planning for sprint 2. I will be responsible for starting to conceptualize and develop the data analysis module that will be presented to analysts for decision-making purposes.
+
+#### Is there some obstacle in the way ?
+The main challenge is that my knowledge of data analysis is basic; therefore, I need to study this in order to develop a solid module that presents truly essential information to the user.
+
