@@ -35,10 +35,10 @@ So far, there have been no obstacles in the development of the tasks completed.
 #### What did I do last week?
 During the past week, I was involved in integrating the responsibilities of each team member regarding the project. One of these responsibilities was to display real-time data on the map, along with the consumption of the necessary APIs for this purpose.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 During this week, I will be focusing on fulfilling the requirements for Sprint 2. This entails developing the functionality to display real-time spaces on the application's map, as well as providing users with information about these spaces. This will enhance the user experience when navigating the map and checking the availability of these spaces.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 One of the main challenges this week was to display real-time occupancy data for the spaces. In other words, if data was updated, it required a page reload to see these updated details on the map. Therefore, the biggest hurdle was to explore tools that would allow me to achieve this dynamically and present this real-time data in a way that users wouldn't need to refresh the application to obtain accurate information.
 
 # Juan Manuel Gómez Piedrahita
@@ -64,13 +64,24 @@ The biggest obstacle will be time. Having other academic commitments, the most c
 ## Week August 9 - August 16
 
 #### What did I do last week?
-Last week I was finishing some tasks such as high-level diagram, and domain model. As well, I worked on Workshop 1 (group part), creating the view and inserting the data. Finally, I did the integration and testing of the project with my colleagues, merging all branches and refining details for the last week of this sprint.
+Last week I finished some tasks such as high-level diagram, and domain model. As well, I worked on Workshop 1 (group part), creating the view and inserting the data. Finally, I did the integration and testing of the project with my colleagues, merging all branches and refining details for the last week of this sprint.
 
 #### What am I going to do this week?
 During this week, I'm going to start defining my jobs for the new sprint and start working on it, where I'm going to focus on the Data Analytics module and the views for the user.
 
 #### Is there some obstacle in the way?
-This week we face some failures at the moment that we start the merge among all the branches, but we finally overcome it.
+This week we faced some failures at the moment that we started the merge among all the branches, but we finally overcame it.
+
+## Week August 17 - August 23
+
+#### What did I do last week?
+During the past week, I started to look for some alternatives to Arduino to improve the communication between the sensors and the database. As well, I started to look for information that could help me in the development of the requirements for sprint 2.
+
+#### What am I going to do this week?
+During this week, I will be focusing on fulfilling the requirements for Sprint 2. This entails developing the functionality of CRUD operations for the administrator to manage spaces, as well, as the login and signup for the users. On the other hand, I'm going to start the migration from Arduino to Raspberry.
+
+#### Is there some obstacle in the way?
+One of the main challenges this week will be the migration to Raspberry because I don't have experience using this device. But I'm sure I will overcome this obstacle and the migration will be successful.
 
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
