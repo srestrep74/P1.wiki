@@ -36,5 +36,12 @@ The fourth and final question, although similar to the second one, had a differe
 
 [[images/high_level_diagram.png]]
 
-# Components Diagram
+# Deployment diagram
+![image](https://github.com/srestrep74/P1/assets/101935784/d387244a-7975-4ac4-90f0-f85ee85913cf)
+
+# Components diagram
 ![image](https://github.com/srestrep74/P1/assets/102838138/f965fd3c-e304-4a8c-832e-50b83233d221)
+
+# Data Base schema
+![image](https://github.com/srestrep74/P1/assets/101935784/0fbc4be4-d59f-4f64-b818-b0b27c6feb6f)
+
