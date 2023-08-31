@@ -35,3 +35,6 @@ The fourth and final question, although similar to the second one, had a differe
 # High level diagram
 
 [[images/high_level_diagram.png]]
+
+# Components Diagram
+![image](https://github.com/srestrep74/P1/assets/102838138/f965fd3c-e304-4a8c-832e-50b83233d221)
