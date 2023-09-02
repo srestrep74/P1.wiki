@@ -41,6 +41,17 @@ During this week, I will be focusing on fulfilling the requirements for Sprint 2
 #### Is there some obstacle in the way?
 One of the main challenges this week was to display real-time occupancy data for the spaces. In other words, if data was updated, it required a page reload to see these updated details on the map. Therefore, the biggest hurdle was to explore tools that would allow me to achieve this dynamically and present this real-time data in a way that users wouldn't need to refresh the application to obtain accurate information.
 
+## Week August 24 - August 31
+
+#### What did I do last week ?
+During the past week, I was working on my sprint requirement, as well as beginning the design and planning for this sprint with my team, where we determined what will be done in this sprint
+
+#### What am I going to do this week ?
+This week, I will be finishing the requirement assigned to me in this sprint. Additionally, I will also be working on the design aspect, creating component and deployment diagrams.
+
+#### Is there some obstacle in the way ?
+One of the biggest obstacles this week has been with the development of my requirement because I've needed to research JavaScript syntax and ways to accomplish certain tasks, which has delayed the development of this requirement and its functionality.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
