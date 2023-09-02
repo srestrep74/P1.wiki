@@ -43,13 +43,13 @@ One of the main challenges this week was to display real-time occupancy data for
 
 ## Week August 24 - August 31
 
-#### What did I do last week ?
+#### What did I do last week?
 During the past week, I was working on my sprint requirement, as well as beginning the design and planning for this sprint with my team, where we determined what will be done in this sprint
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 This week, I will be finishing the requirement assigned to me in this sprint. Additionally, I will also be working on the design aspect, creating component and deployment diagrams.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 One of the biggest obstacles this week has been with the development of my requirement because I've needed to research JavaScript syntax and ways to accomplish certain tasks, which has delayed the development of this requirement and its functionality.
 
 # Juan Manuel Gómez Piedrahita
@@ -94,13 +94,24 @@ During this week, I will be focusing on fulfilling the requirements for Sprint 2
 #### Is there some obstacle in the way?
 One of the main challenges this week will be the migration to Raspberry because I don't have experience using this device. But I'm sure I will overcome this obstacle and the migration will be successful.
 
+## Week August 24 - August 31
+
+#### What did I do last week?
+During the past week, I was working on my sprint requirements (RF11 and RF5), as well as beginning the design and planning for this sprint with my team. On the other hand, I had been working on our migration to Raspberry Pi.
+
+#### What am I going to do this week?
+This week, I will be finishing the requirements assigned to me in this sprint. Additionally, I will finish the migration, and maybe start the integration with the requirements that my teammates had developed for this sprint.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
 #### What am I going to do this week?
 During this week, I will dedicate myself to analyzing the problem we are going to work on and delimiting it to what we are going to do. In this line of thinking, I will contribute to the tasks we have as a team, which include the Product Vision Board, requirement definition, information gathering (to demonstrate the existence of our issue) through a survey and analysis of the collected data, and other important tasks to start developing our idea.
 
 #### Is there some obstacle in the way?
-The biggest obstacle I see will be the condensation of information and ideas. When starting to tackle a project, you wants to do everything, and it cannot be that way. Additionally, there is a lot of information about the items to fulfill, and I believe that organization will be a key factor
+The biggest obstacle I see will be the condensation of information and ideas. When starting to tackle a project, you want to do everything, and it cannot be that way. Additionally, there is a lot of information about the items to fulfill, and I believe that organization will be a key factor
 
 ## Week August 4 - August 8
 
