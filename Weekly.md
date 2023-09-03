@@ -149,3 +149,13 @@ Throughout this week, I will define the planning for sprint 2. I will be respons
 #### Is there some obstacle in the way ?
 The main challenge is that my knowledge of data analysis is basic; therefore, I need to study this in order to develop a solid module that presents truly essential information to the user.
 
+## Week August 24 - August 31
+
+#### What did I do last week?
+Last week, I was working on the data analysis module's development. I was responsible for planning and executing all the queries, and displaying them without any type of graphs in the HTML.
+
+#### What am I going to do this week?
+During this week, I plan to supplement and add more information to what is currently being displayed, and also incorporate graphs to make the information much easier for the user to interpret.
+
+#### Is there some obstacle in the way?
+The main obstacle is time; it has been weeks of exams and submissions, which makes it challenging to dedicate as much time to the project as I would like
