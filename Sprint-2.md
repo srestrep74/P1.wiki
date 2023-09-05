@@ -10,6 +10,9 @@
 ![image](https://github.com/srestrep74/P1/assets/101935784/1bd397b0-fafa-4963-9f8d-120255d61524)
 
 # 2. Mockups
+Here is an attached static view of the mockup. To have a better experience, we recommend accessing the link and playing it.
+
+https://marvelapp.com/prototype/jdai3b4
 
 ![image](https://github.com/srestrep74/P1/assets/101935784/b715715e-52fe-4e5e-804e-dee9481a818f)
 
@@ -33,7 +36,3 @@
 
 ![image](https://github.com/srestrep74/P1/assets/101935784/843c8068-815b-4bea-8acc-87be150877c2)
 
-
-Here is an attached static view of the mockup. To have a better experience, we recommend accessing the link and playing it.
-
-https://marvelapp.com/prototype/jdai3b4
