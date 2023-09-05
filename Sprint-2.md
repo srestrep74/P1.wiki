@@ -10,6 +10,30 @@
 ![image](https://github.com/srestrep74/P1/assets/101935784/1bd397b0-fafa-4963-9f8d-120255d61524)
 
 # 2. Mockups
+
+![image](https://github.com/srestrep74/P1/assets/101935784/c916c3d3-fac8-427a-a85b-0f302bbe146f)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/71a5485b-bf49-433a-b142-685abc4dd440)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/98ee0227-e2de-4afc-a47e-8b5ce2a5e229)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/a447b568-dff0-48cb-9e45-076d384a41e0)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/f350c848-55ca-4f41-a882-49416dae382b)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/ddfa0d87-8d6f-4689-8cf6-16acbd7dc5ec)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/52260d94-a927-44d7-a0a2-1bb5a1dc5a64)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/6e5dc113-3f8d-466a-8ce9-7739cb064de5)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/61872024-fe55-4e5c-bb29-7c8b0159b972)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/e312030d-c1db-440a-ab56-9b4cff4b1dc9)
+
+![image](https://github.com/srestrep74/P1/assets/101935784/843c8068-815b-4bea-8acc-87be150877c2)
+
+
 Here is an attached static view of the mockup. To have a better experience, we recommend accessing the link and playing it.
 
 https://marvelapp.com/prototype/jdai3b4
