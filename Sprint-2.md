@@ -10,3 +10,6 @@
 ![image](https://github.com/srestrep74/P1/assets/101935784/1bd397b0-fafa-4963-9f8d-120255d61524)
 
 # 2. Mockups
+Here is an attached static view of the mockup. To have a better experience, we recommend accessing the link and playing it.
+
+https://marvelapp.com/prototype/jdai3b4
