@@ -11,7 +11,7 @@
 
 # 2. Mockups
 
-![image](https://github.com/srestrep74/P1/assets/101935784/c916c3d3-fac8-427a-a85b-0f302bbe146f)
+![image](https://github.com/srestrep74/P1/assets/101935784/b715715e-52fe-4e5e-804e-dee9481a818f)
 
 ![image](https://github.com/srestrep74/P1/assets/101935784/71a5485b-bf49-433a-b142-685abc4dd440)
 
