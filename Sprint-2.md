@@ -1,13 +1,13 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-![image](https://github.com/srestrep74/P1/assets/101935784/b97c80a3-7fe2-4fec-a55d-66a081678837)
+![image](https://github.com/srestrep74/P1/assets/101935784/5dfe63e7-2724-4f6d-8204-19d075c34887)
 
 ## 1.2. Component Diagram
 ![image](https://github.com/srestrep74/P1/assets/102838138/f965fd3c-e304-4a8c-832e-50b83233d221)
 
 ## 1.3. Data Model
-![image](https://github.com/srestrep74/P1/assets/101935784/1bd397b0-fafa-4963-9f8d-120255d61524)
+![image](https://github.com/srestrep74/P1/assets/101935784/9d79d3e0-be72-42b7-9cd6-6ca974cb3711)
 
 # 2. Mockups
 Here is an attached static view of the mockup. To have a better experience, we recommend accessing the link and playing it.
