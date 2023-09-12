@@ -10,7 +10,7 @@ During this week, one of the main obstacles is to effectively define many of the
 
 ## Week August 4 - August 8
 
-#### What did I do last week ?
+#### What did I do last week?
 During the past week, functional requirements were defined for the software product being developed. In addition, other types of requirements such as database, performance, etc., were also defined. On the other hand, research began regarding the development of the initial functional requirements, seeking technologies that would enable the facilitation of their development.
 
 #### What am I going to do this week?
@@ -22,7 +22,7 @@ One of the main obstacles so far has been the development time. Although for thi
 ## Week August 9 - August 16
 
 #### What did I do last week?
-During the past week, I was working on developing the interface component of the map that will display the application. For this purpose, I utilized the Leaflet API, which allows me to showcase the map. Additionally, based on the API developed by other colleagues that connects with Ubidots, I was able to render markers on the map indicating which locations were occupied and which ones were not, using this data.
+During the past week, I was working on developing the interface component of the map that will display the application. For this purpose, I utilized the Leaflet API, which allows me to showcase the map. Additionally, based on the API developed by other colleagues that connect with Ubidots, I was able to render markers on the map indicating which locations were occupied and which ones were not, using this data.
 
 #### What am I going to do this week?
 During this week, I will continue with the project development, specifically focusing on the map visualization and user interface design aspects.
@@ -44,10 +44,10 @@ One of the main challenges this week was to display real-time occupancy data for
 ## Week August 24 - August 31
 
 #### What did I do last week?
-During the past week, I was working on my sprint requirement, as well as beginning the design and planning for this sprint with my team, where we determined what will be done in this sprint
+During the past week, I was working on my sprint requirement, as well as beginning the design and planning for this sprint with my team, where we determined what would be done in this sprint
 
 #### What am I going to do this week?
-This week, I will be finishing the requirement assigned to me in this sprint. Additionally, I will also be working on the design aspect, creating component and deployment diagrams.
+This week, I will be finishing the requirements assigned to me in this sprint. Additionally, I will also be working on the design aspect, creating component and deployment diagrams.
 
 #### Is there some obstacle in the way?
 One of the biggest obstacles this week has been with the development of my requirement because I've needed to research JavaScript syntax and ways to accomplish certain tasks, which has delayed the development of this requirement and its functionality.
@@ -56,7 +56,7 @@ One of the biggest obstacles this week has been with the development of my requi
 ## Week July 27 - August 3
 
 #### What am I going to do this week?
-During this week, I will dedicate myself to carrying out and clearly defining the problem that will be addressed by the project, as well I will search for information about the tools that we are going to use (DB, frameworks, IoT, etc.). For that purpose, I will follow some tasks from Sprint 0 properly, such as the Product Vision Board, Sprint Planning, and other activities as defining functional requirements, together with my team.
+During this week, I will dedicate myself to carrying out and clearly defining the problem that will be addressed by the project, as well as I will search for information about the tools that we are going to use (DB, frameworks, IoT, etc.). For that purpose, I will follow some tasks from Sprint 0 properly, such as the Product Vision Board, Sprint Planning, and other activities as defining functional requirements, together with my team.
 
 #### Is there some obstacle in the way?
 During this week, one of the main obstacles is to rightly define each component involved in solving the problem, such as the proposed solution, or the functional requirements for implementing this solution in the best possible way. Another obstacle for this week could be showing that our problem is something really meaningful and will be something useful.
@@ -94,13 +94,35 @@ During this week, I will be focusing on fulfilling the requirements for Sprint 2
 #### Is there some obstacle in the way?
 One of the main challenges this week will be the migration to Raspberry because I don't have experience using this device. But I'm sure I will overcome this obstacle and the migration will be successful.
 
-## Week August 24 - August 31
+## Week August 24 - August 30
 
 #### What did I do last week?
 During the past week, I was working on my sprint requirements (RF11 and RF5), as well as beginning the design and planning for this sprint with my team. On the other hand, I had been working on our migration to Raspberry Pi.
 
 #### What am I going to do this week?
 This week, I will be finishing the requirements assigned to me in this sprint. Additionally, I will finish the migration, and maybe start the integration with the requirements that my teammates had developed for this sprint.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week August 31 - September 5
+
+#### What did I do last week?
+During the past week, I was checking and testing my sprint requirements, as well as I started to work on requirements for the upcoming sprints.
+
+#### What am I going to do this week?
+This week, I will be finishing all pending for this sprint, especially, the Raspberry migration.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week September 6 - September 12
+
+#### What did I do last week?
+During the past week, I finished some requirements for the upcoming sprints, as well as finished the Raspberry migration.
+
+#### What am I going to do this week?
+This week, my team and I will start the new sprint, so I will be working on the requirements for the third sprint.
 
 #### Is there some obstacle in the way?
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
@@ -120,7 +142,7 @@ Last week I helped with the development of our project's planning. I finished de
 
 #### What am I going to do this week?
 
-During this week, I will dedicate myself to finishing Deliverable 1. I will assist in testing and integrating the API with the map interface, so that it can handle at least 2 devices simultaneously. I will also start gathering information about the spaces at the university to later add them to the application."
+During this week, I will dedicate myself to finishing Deliverable 1. I will assist in testing and integrating the API with the map interface so that it can handle at least 2 devices simultaneously. I will also start gathering information about the spaces at the university to later add them to the application."
 
 #### Is there some obstacle in the way?
 
@@ -141,12 +163,12 @@ I see time as a potential obstacle ahead. There are many academic responsibiliti
 ## Week August 17 - August 23
 
 #### What did I do last week?
-Last week, I took charge of supporting the testing and integration process of API consumption. Additionally, I designed the pitch for the presentation and finalized details for delivery 1.
+Last week, I took charge of supporting the testing and integration process of API consumption. Additionally, I designed the pitch for the presentation and finalized the details for delivery 1.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 Throughout this week, I will define the planning for sprint 2. I will be responsible for starting to conceptualize and develop the data analysis module that will be presented to analysts for decision-making purposes.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 The main challenge is that my knowledge of data analysis is basic; therefore, I need to study this in order to develop a solid module that presents truly essential information to the user.
 
 ## Week August 24 - August 31
@@ -155,7 +177,7 @@ The main challenge is that my knowledge of data analysis is basic; therefore, I 
 Last week, I was working on the data analysis module's development. I was responsible for planning and executing all the queries, and displaying them without any type of graphs in the HTML.
 
 #### What am I going to do this week?
-During this week, I plan to supplement and add more information to what is currently being displayed, and also incorporate graphs to make the information much easier for the user to interpret.
+During this week, I plan to supplement and add more information to what is currently being displayed and also incorporate graphs to make the information much easier for the user to interpret.
 
 #### Is there some obstacle in the way?
 The main obstacle is time; it has been weeks of exams and submissions, which makes it challenging to dedicate as much time to the project as I would like
