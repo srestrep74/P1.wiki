@@ -71,7 +71,7 @@ During the previous week, I focused on the user authentication requirement and t
 #### What am I going to do this week ?
 During this week, I will be conducting integration work with my team. We will assess the functioning of the entire integrated application and make refinements to some of the developed functionalities.
 
-#### Is there som obstacle in the way ?
+#### Is there some obstacle in the way ?
 The only obstacle that could have arisen occurred during the integration phase. Because there was significant advancement in development during this sprint, we had to perform various tests on the developed modules and provide corrections and feedback as necessary.
 
 # Juan Manuel Gómez Piedrahita
