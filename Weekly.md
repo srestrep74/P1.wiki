@@ -52,6 +52,28 @@ This week, I will be finishing the requirements assigned to me in this sprint. A
 #### Is there some obstacle in the way?
 One of the biggest obstacles this week has been with the development of my requirement because I've needed to research JavaScript syntax and ways to accomplish certain tasks, which has delayed the development of this requirement and its functionality.
 
+## Week August 31 - September 5
+
+#### What did I do last week ?
+During the previous week, I worked on the requirements assigned to me for this sprint. In particular, I focused on optimizing data consumption to ensure real-time updates on the map. Furthermore, I worked on making the map more interactive, allowing for dynamic visualization of spaces.
+
+#### What am I going to do this week ?
+Throughout this week, I will be meeting with my work team to finalize certain aspects of the API consumption necessary for our project. Furthermore, we will be focusing on integration tasks, and I will continue working on the authentication and application comments requirement.
+
+#### Is there some obstacle in the way ?
+The primary challenge this week revolved around optimizing real-time data consumption from the map, as well as efficiently managing the different user types within the application, each with their distinct sets of functionality.
+
+## Week September 6 - September 12
+
+#### What did I do last week ?
+During the previous week, I focused on the user authentication requirement and the management of comments for spaces. Concerning authentication, I allowed for the existence of two distinct user types, each with their respective permitted functionalities within the application.
+
+#### What am I going to do this week ?
+During this week, I will be conducting integration work with my team. We will assess the functioning of the entire integrated application and make refinements to some of the developed functionalities.
+
+#### Is there som obstacle in the way ?
+The only obstacle that could have arisen occurred during the integration phase. Because there was significant advancement in development during this sprint, we had to perform various tests on the developed modules and provide corrections and feedback as necessary.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
