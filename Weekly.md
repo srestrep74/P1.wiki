@@ -181,3 +181,25 @@ During this week, I plan to supplement and add more information to what is curre
 
 #### Is there some obstacle in the way?
 The main obstacle is time; it has been weeks of exams and submissions, which makes it challenging to dedicate as much time to the project as I would like
+
+## Week August 31 - September 5
+
+#### What did I do last week?
+During the past week, I took charge of improving the data analysis module. The information is now displayed graphically, which greatly enhances the aesthetics of the application
+
+#### What am I going to do this week?
+This week, I will be responsible for testing the data analysis module to ensure the accuracy of the information. Additionally, I will work on improving the application's performance and completing the mockups that were assigned as tasks.
+
+#### Is there some obstacle in the way?
+The main obstacle is time. There are many additional responsibilities, and I need to organize my schedule well to fulfill everything.
+
+## Week September 6 - September 12
+
+#### What did I do last week?
+During the past week, I created the mockups, corrected errors in the data analysis module's forms, and was able to optimize the page's performance, significantly reducing its loading time.
+
+#### What am I going to do this week?
+This week, I will focus on completing integration and testing with my colleagues, making some adjustments to the pitch structure, and preparing for the presentation. We are also starting a new sprint, so we need to distribute responsibilities.
+
+#### Is there some obstacle in the way?
+The main challenge will be ensuring that everything goes well during the presentation. Since this development involves hardware, it becomes quite complex, and it's necessary to consider even the smallest details.
