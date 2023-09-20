@@ -54,24 +54,24 @@ One of the biggest obstacles this week has been with the development of my requi
 
 ## Week August 31 - September 5
 
-#### What did I do last week ?
+#### What did I do last week?
 During the previous week, I worked on the requirements assigned to me for this sprint. In particular, I focused on optimizing data consumption to ensure real-time updates on the map. Furthermore, I worked on making the map more interactive, allowing for dynamic visualization of spaces.
 
-#### What am I going to do this week ?
-Throughout this week, I will be meeting with my work team to finalize certain aspects of the API consumption necessary for our project. Furthermore, we will be focusing on integration tasks, and I will continue working on the authentication and application comments requirement.
+#### What am I going to do this week?
+Throughout this week, I will be meeting with my work team to finalize certain aspects of the API consumption necessary for our project. Furthermore, we will be focusing on integration tasks, and I will continue working on the authentication and application comments requirements.
 
-#### Is there some obstacle in the way ?
-The primary challenge this week revolved around optimizing real-time data consumption from the map, as well as efficiently managing the different user types within the application, each with their distinct sets of functionality.
+#### Is there some obstacle in the way?
+The primary challenge this week revolved around optimizing real-time data consumption from the map, as well as efficiently managing the different user types within the application, each with its distinct sets of functionality.
 
 ## Week September 6 - September 12
 
-#### What did I do last week ?
+#### What did I do last week?
 During the previous week, I focused on the user authentication requirement and the management of comments for spaces. Concerning authentication, I allowed for the existence of two distinct user types, each with their respective permitted functionalities within the application.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 During this week, I will be conducting integration work with my team. We will assess the functioning of the entire integrated application and make refinements to some of the developed functionalities.
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 The only obstacle that could have arisen occurred during the integration phase. Because there was significant advancement in development during this sprint, we had to perform various tests on the developed modules and provide corrections and feedback as necessary.
 
 # Juan Manuel Gómez Piedrahita
@@ -145,6 +145,17 @@ During the past week, I finished some requirements for the upcoming sprints, as 
 
 #### What am I going to do this week?
 This week, my team and I will start the new sprint, so I will be working on the requirements for the third sprint.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week September 13 - September 19
+
+#### What did I do last week?
+During the past week, I started to work on the new requirements for the third sprint. As well, with my team, we did the sprint retrospective and defined what are we going to do during this sprint.
+
+#### What am I going to do this week?
+This week, I will continue with the development of the requirements I was given.
 
 #### Is there some obstacle in the way?
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
