@@ -7,7 +7,7 @@
 ![image](https://github.com/srestrep74/P1/assets/102838138/f965fd3c-e304-4a8c-832e-50b83233d221)
 
 ## 1.3. Data Model
-![image](https://github.com/srestrep74/P1/assets/101935784/9d79d3e0-be72-42b7-9cd6-6ca974cb3711)
+![image](https://github.com/srestrep74/P1/assets/101935784/b3b8d319-1790-486b-94c1-424e4650907b)
 
 # 2. Mockups
 Here is an attached static view of the mockup. To have a better experience, we recommend accessing the link and playing it.
