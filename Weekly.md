@@ -74,6 +74,17 @@ During this week, I will be conducting integration work with my team. We will as
 #### Is there some obstacle in the way?
 The only obstacle that could have arisen occurred during the integration phase. Because there was significant advancement in development during this sprint, we had to perform various tests on the developed modules and provide corrections and feedback as necessary.
 
+## Week September 13 - September 19
+
+#### What did I do last week?
+This week, I met with my team to define the tasks for this sprint and allocate the requirements that will be developed during this sprint. Additionally, we discussed some pending topics and definitions related to the project, specifically regarding how to manage the spaces.
+
+#### What am I going to do this week ?
+This week, I will continue with the development of the requirements that fall under my responsibility for this sprint. Additionally, we will have our weekly team meeting during which we will perform integration of the progress made. Furthermore, we will also begin the design phase as planned for this sprint.
+
+#### Is there some obstacle in the way ?
+The main obstacle is the definition and team discussion regarding how to manage the aspect of spaces because many of them are not occupied by a single person, while others are. Finding a solution to this has been the most challenging part.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
