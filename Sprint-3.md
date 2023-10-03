@@ -1,7 +1,7 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-![image](https://github.com/srestrep74/P1/assets/101935784/0301ea5b-4d8f-4a04-8565-4708d8a8db43)
+![image](https://github.com/srestrep74/P1/assets/101935784/be20c065-b6b5-4add-b841-858261e3a879)
 
 ## 1.2. Component Diagram
 ![image](https://github.com/srestrep74/P1/assets/102838138/f965fd3c-e304-4a8c-832e-50b83233d221)
