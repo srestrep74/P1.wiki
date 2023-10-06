@@ -171,6 +171,17 @@ This week, I will continue with the development of the requirements I was given.
 #### Is there some obstacle in the way?
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
 
+## Week September 20 - September 27
+
+#### What did I do last week?
+During the past week, I finished one of my requirements about reminders, and now the user can set reminders, but the notification doesn't send yet.
+
+#### What am I going to do this week?
+I'll investigate how to make that the system send the notifications, as well, I will improve our Deployment Diagram.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
 #### What am I going to do this week?
