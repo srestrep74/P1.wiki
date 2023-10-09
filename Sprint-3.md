@@ -8,7 +8,7 @@
 
 ## 1.3. Data Model
 ### Schema
-![image](https://github.com/srestrep74/P1/assets/101935784/bf8a8b57-356a-43b2-9e32-bfd0d3b0347d)
+![image](https://github.com/srestrep74/P1/assets/101935784/63554fc9-14e9-49c2-9df7-5d6a51a056c4)
 
 ### Data Dictionary
 ![image](https://github.com/srestrep74/P1/assets/101935784/9ec3e0ee-fa01-4a5f-bd9e-89072e657871)
