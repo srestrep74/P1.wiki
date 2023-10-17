@@ -20,3 +20,7 @@
 ![image](https://github.com/srestrep74/P1/assets/101935784/58c399a5-d5f8-483a-9f8d-3bd35e3c2f59)
 
 ![image](https://github.com/srestrep74/P1/assets/101935784/a8e5ae13-0b7d-4ae8-b348-42742d2aec73)
+
+# 2. Corporate Image
+
+![image](https://github.com/srestrep74/P1/assets/101935784/db9bd4b4-9aa8-4238-81a4-19747807cf6f)
