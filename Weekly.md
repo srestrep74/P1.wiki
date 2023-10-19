@@ -85,6 +85,28 @@ This week, I will continue with the development of the requirements that fall un
 #### Is there some obstacle in the way ?
 The main obstacle is the definition and team discussion regarding how to manage the aspect of spaces because many of them are not occupied by a single person, while others are. Finding a solution to this has been the most challenging part.
 
+## Week September 20 - September 27
+
+#### What did I do last week ?
+Last week, I continued working on the development of my requirements, focusing on refining the comments section. Additionally, I implemented the ability for users to update their profile information.
+
+#### What am I going to do this week ?
+This week, I will proceed with the development of my requirements, including enhancing the aesthetic aspects of the map and improving certain aspects of space visualization. Furthermore, I will be meeting with my team to review progress and carry out the integration of these updates
+
+#### Is there some obstacle in the way ? 
+The obstacle we encountered this week was our attempt to migrate from our database hosted on Clever Cloud to Google Cloud in order to achieve better performance and increased availability
+
+## Week September 28 - October 4
+
+#### What did I do last week ?
+Last week, I continued working on my requirements and also assisted in correcting the respective diagrams from the previous delivery
+
+#### What am I going to do this week ?
+This week, I will once again engage in integration with the team and assess the current status of the requirements for this sprint
+
+#### Is there some obstacle in the way ?
+The challenge was to integrate the requirements that each team member had been working on correctly and ensure there were no errors when combining all these advancements
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
