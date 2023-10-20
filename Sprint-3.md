@@ -28,3 +28,5 @@
 We can see the corporate image in the navbar (this is the main view of the app) but in all views we have the navbar with our logo.
 ![image](https://github.com/srestrep74/P1/assets/101935784/febf3344-cc59-49aa-83e2-fa00d332e960)
 
+# 3. Video
+https://www.youtube.com/watch?v=ffyaPOOqJDk
