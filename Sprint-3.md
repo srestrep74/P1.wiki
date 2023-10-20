@@ -23,10 +23,17 @@
 
 # 2. Corporate Image
 
+## Logo
 ![image](https://github.com/srestrep74/P1/assets/101935784/db9bd4b4-9aa8-4238-81a4-19747807cf6f)
 
-We can see the corporate image in the navbar (this is the main view of the app) but in all views we have the navbar with our logo.
+## Slogan
+The University in the palm of your hand
+
+## Brand identity integrated
+We can see the corporate image in the navbar (these are some views of the app) but in all views we have the navbar with our logo.
 ![image](https://github.com/srestrep74/P1/assets/101935784/febf3344-cc59-49aa-83e2-fa00d332e960)
+![image](https://github.com/srestrep74/P1/assets/101935784/076fa836-18fa-44e8-a5ae-19800ae0d931)
+![image](https://github.com/srestrep74/P1/assets/101935784/3f87d7fe-277b-4494-b041-e3ff009a2e62)
 
 # 3. Video
 https://www.youtube.com/watch?v=ffyaPOOqJDk
