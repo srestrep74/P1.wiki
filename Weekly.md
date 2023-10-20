@@ -280,3 +280,36 @@ This week, I will focus on completing integration and testing with my colleagues
 
 #### Is there some obstacle in the way?
 The main challenge will be ensuring that everything goes well during the presentation. Since this development involves hardware, it becomes quite complex, and it's necessary to consider even the smallest details.
+
+## Week September 13 - September 19
+
+#### What did I do last week?
+This week, we have the sprint planning to define the tasks for this sprint. Additionally, we discussed some pending topics and definitions related to the project, in order to have a good work plan.
+
+#### What am I going to do this week ?
+This week, I will start with the 3 missing requirements of the analysis module. 
+
+#### Is there some obstacle in the way ?
+The main obstacle is the definition and team discussion regarding how to manage the aspect of spaces because many of them are not occupied by a single person, while others are. Finding a solution to this has been the most challenging part.
+
+## Week September 20 - September 27
+
+#### What did I do last week ?
+Last week, I worked on the development of the analysis modul, rendering the images and graphs in order to show clearly the information. 
+
+#### What am I going to do this week ?
+This week, I will finish this module, start to develop the PDF downloading and improving the performance.
+
+#### Is there some obstacle in the way ? 
+The obstacle we encountered this week was our attempt to migrate from our database hosted on Clever Cloud to Google Cloud in order to achieve better performance and increased availability
+
+## Week September 28 - October 4
+
+#### What did I do last week ?
+Last week, I continued working on my requirements and finishing the develop of the analysis module.
+
+#### What am I going to do this week ?
+This week, I will help with the integration with the team and check the last details for the sprint.
+
+#### Is there some obstacle in the way ?
+Time is the main obstacle, but i hope finish all in a good way.
