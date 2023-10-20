@@ -21,6 +21,8 @@
 
 ![image](https://github.com/srestrep74/P1/assets/101935784/a8e5ae13-0b7d-4ae8-b348-42742d2aec73)
 
+![image](https://github.com/srestrep74/P1/assets/101935784/0b5ec1b8-fedd-4ced-b99e-6dee3051055c)
+
 # 2. Corporate Image
 
 ## Logo
