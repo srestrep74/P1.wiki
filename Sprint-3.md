@@ -33,7 +33,7 @@ The University in the palm of your hand
 We can see the corporate image in the navbar (these are some views of the app) but in all views we have the navbar with our logo.
 ![image](https://github.com/srestrep74/P1/assets/101935784/febf3344-cc59-49aa-83e2-fa00d332e960)
 ![image](https://github.com/srestrep74/P1/assets/101935784/076fa836-18fa-44e8-a5ae-19800ae0d931)
-![image](https://github.com/srestrep74/P1/assets/101935784/3f87d7fe-277b-4494-b041-e3ff009a2e62)
+![image](https://github.com/srestrep74/P1/assets/101935784/25251f3e-265c-4105-9088-fd6704942702)
 
 # 3. Video
 https://www.youtube.com/watch?v=ffyaPOOqJDk
