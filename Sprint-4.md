@@ -3,8 +3,6 @@
 
 # 2. Poster
 ![image](https://github.com/srestrep74/P1/assets/102838138/38f44d52-bbab-407e-aca4-ccf2280f1b39)
-![image](https://github.com/srestrep74/P1/assets/102838138/936bd652-3c0b-4232-8a65-a20dd95c2837)
-
 
 # 3. System design
 
