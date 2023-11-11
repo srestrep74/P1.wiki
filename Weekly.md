@@ -107,6 +107,39 @@ This week, I will once again engage in integration with the team and assess the 
 #### Is there some obstacle in the way?
 The challenge was to integrate the requirements that each team member had been working on correctly and ensure there were no errors when combining all these advancements.
 
+## Week October 17 - October 22
+
+#### What did I do last week?
+Last week, I was fine-tuning some details regarding the main view of the page, such as the map.
+
+#### What am I going to do this week?
+During this week, I will continue refining details in this view since it is the most important and should provide the best user experience.
+
+#### Is there some obstacle in the way?
+The main challenge has been improving all these details in recent weeks, and perhaps overlooking some of them since they are not easily noticeable.
+
+## Week October 23 - October 29
+
+#### What did I do last week?
+During last week, I continued working on the UX of the map, which is now completed with excellent visualizations of the spaces.
+
+#### What am I going to do this week?
+I'll finish the development of the last functional requirements that we defined (RF21), and I'll start to work on other aspects of the project, such as UX and performance.
+
+#### Is there some obstacle in the way?
+The main challenge has been making the page responsive, meaning ensuring that each new component added is responsive along with the existing ones.
+
+## Week October 30 - November 5
+
+#### What did I do last week?
+During last week, I was working on the responsive design of the page, especially focusing on the main view of the map
+
+#### What am I going to do this week?
+This week, I will be fine-tuning final details of the UX, such as the comments section for spaces, and other basic elements like error alerts for users. Additionally, I will be completing the deployment
+
+#### Is there some obstacle in the way?
+One of the main challenges is making the page so user-friendly that everyone feels comfortable and understands its purpose or how to use it.
+
 # Juan Manuel Gómez Piedrahita
 ## Week July 27 - August 3
 
