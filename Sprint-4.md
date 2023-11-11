@@ -2,7 +2,7 @@
 ![image](https://github.com/srestrep74/P1/assets/101935784/bc660bde-0815-4eb6-a17c-98dad1798b0c)
 
 # 2. Poster
-![image](https://github.com/srestrep74/P1/assets/102838138/38f44d52-bbab-407e-aca4-ccf2280f1b39)
+![image](https://github.com/srestrep74/P1/assets/101935784/b610613a-f166-4cb3-99a3-b4e48f01cba7)
 
 # 3. System design
 
