@@ -215,7 +215,7 @@ I'll start to look at how to cope with spaces that can have multiple occupations
 #### Is there some obstacle in the way?
 The challenge was to integrate the requirements that each team member had been working on correctly and ensure there were no errors when combining all these advancements.
 
-## Week October 16 - October 22
+## Week October 17 - October 22
 
 #### What did I do last week?
 The past week was recess week. But for the week before recess, I could do everything I proposed that week.
