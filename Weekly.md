@@ -96,7 +96,7 @@ This week, I will proceed with the development of my requirements, including enh
 #### Is there some obstacle in the way? 
 The obstacle we encountered this week was our attempt to migrate from our database hosted on Clever Cloud to Google Cloud in order to achieve better performance and increased availability.
 
-## Week September 28 - October 4
+## Week September 28 - October 6
 
 #### What did I do last week?
 Last week, I continued working on my requirements and also assisted in correcting the respective diagrams from the previous delivery.
@@ -199,12 +199,12 @@ The biggest obstacle will be time. Having other academic commitments, the most c
 During the past week, I finished one of my requirements about reminders, and now the user can set reminders, but the notification doesn't send yet.
 
 #### What am I going to do this week?
-I'll investigate how to make that the system send the notifications, as well, I will improve our Deployment Diagram.
+I'll investigate how to make the system send the notifications, as well, I will improve our Deployment Diagram.
 
 #### Is there some obstacle in the way?
 The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
 
-## Week September 28 - October 4
+## Week September 28 - October 6
 
 #### What did I do last week?
 During the past week, I finished my requirements about reminders and now the notifications work. And I worked on the Deployment Diagram.
@@ -214,6 +214,39 @@ I'll start to look at how to cope with spaces that can have multiple occupations
 
 #### Is there some obstacle in the way?
 The challenge was to integrate the requirements that each team member had been working on correctly and ensure there were no errors when combining all these advancements.
+
+## Week October 16 - October 22
+
+#### What did I do last week?
+The past week was recess week. But for the week before recess, I could do everything I proposed that week.
+
+#### What am I going to do this week?
+I'll start the development of the new requirements that we defined (RF20 and RF21), and I'll test the database connection with the web app and the Raspberry.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week October 23 - October 29
+
+#### What did I do last week?
+During the past week, I developed the functional requirement (RF20) and I performed the test of the connection of the database.
+
+#### What am I going to do this week?
+I'll finish the development of the last functional requirements that we defined (RF21), and I'll start to work on other aspects of the project, such as UX and performance.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week October 30 - November 5
+
+#### What did I do last week?
+During the past week, I developed the last functional requirement (RF21) and I began to improve the UX.
+
+#### What am I going to do this week?
+I'll finish the UX improvements, and I'll do the deployment of the app in Google Cloud. As well, me and my team are going to do the last tests and the final merge to present our project on November 9.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
 
 # Miguel Angel Hoyos
 ## Week July 27 - August 3
@@ -297,30 +330,30 @@ The main challenge will be ensuring that everything goes well during the present
 #### What did I do last week?
 This week, we have the sprint planning to define the tasks for this sprint. Additionally, we discussed some pending topics and definitions related to the project, in order to have a good work plan.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 This week, I will start with the 3 missing requirements of the analysis module. 
 
-#### Is there some obstacle in the way ?
+#### Is there some obstacle in the way?
 The main obstacle is the definition and team discussion regarding how to manage the aspect of spaces because many of them are not occupied by a single person, while others are. Finding a solution to this has been the most challenging part.
 
 ## Week September 20 - September 27
 
-#### What did I do last week ?
-Last week, I worked on the development of the analysis modul, rendering the images and graphs in order to show clearly the information. 
+#### What did I do last week?
+Last week, I worked on the development of the analysis module, rendering the images and graphs in order to show clearly the information. 
 
-#### What am I going to do this week ?
-This week, I will finish this module, start to develop the PDF downloading and improving the performance.
+#### What am I going to do this week?
+This week, I will finish this module, start to develop the PDF downloading, and improve the performance.
 
-#### Is there some obstacle in the way ? 
+#### Is there some obstacle in the way? 
 The obstacle we encountered this week was our attempt to migrate from our database hosted on Clever Cloud to Google Cloud in order to achieve better performance and increased availability
 
-## Week September 28 - October 4
+## Week September 28 - October 6
 
-#### What did I do last week ?
-Last week, I continued working on my requirements and finishing the develop of the analysis module.
+#### What did I do last week?
+Last week, I continued working on my requirements and finishing the development of the analysis module.
 
-#### What am I going to do this week ?
+#### What am I going to do this week?
 This week, I will help with the integration with the team and check the last details for the sprint.
 
-#### Is there some obstacle in the way ?
-Time is the main obstacle, but i hope finish all in a good way.
+#### Is there some obstacle in the way?
+Time is the main obstacle, but I hope to finish all in a good way.
