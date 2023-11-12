@@ -29,3 +29,17 @@ One thing we should start doing is to better define certain aspects of the proje
 
 ### What should we stop doing?
 What we should stop doing is avoiding slow integrations and instead aim for more frequent ones, which would make the development and testing processes faster and easier. And, finally, start to focus on the important things of the project and stop to think about things that are irrelevant.
+
+#Sprint 4
+This is our last sprint; in the same way, we will address the three questions, but we will give it a focus for our professional future.
+
+### What should we continue doing?
+
+We need to maintain our good teamwork; constant communication was a key tool for the proper development of our project. We should also preserve our passion and motivation for getting things done, as they allow us to achieve good results. Additionally, the order and planning of all activities, no matter how small, are crucial.
+
+### What should we start doing? 
+
+
+
+### What should we stop doing?
+
