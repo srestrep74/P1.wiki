@@ -15,5 +15,8 @@
 ## 3.3. Deployment View
 ![image](https://github.com/srestrep74/P1/assets/101935784/a0fdf0ec-d083-413c-b989-3fe194ec970f)
 
+## 4. Usability analysis
+![image](https://github.com/srestrep74/P1/assets/101935784/9019d20f-3a26-48fe-991a-54074d324950)
+
 # 6. Video
 https://clipchamp.com/watch/krLPROjoFwG
