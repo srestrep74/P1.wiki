@@ -34,12 +34,10 @@ What we should stop doing is avoiding slow integrations and instead aim for more
 This is our last sprint; in the same way, we will address the three questions, but we will give it a focus for our professional future.
 
 ### What should we continue doing?
-
 We need to maintain our good teamwork; constant communication was a key tool for the proper development of our project. We should also preserve our passion and motivation for getting things done, as they allow us to achieve good results. Additionally, the order and planning of all activities, no matter how small, are crucial.
 
 ### What should we start doing? 
-
-
+We should start implementing the application's performance from the early stages to avoid updating the code at the end. We need to begin working from the start with a focus on proper performance.
 
 ### What should we stop doing?
-
+We definitely need to stop delaying the proper handling of integrations from the "Git" as they were a constant issue throughout the project development. It's essential for each of us to become more proficient with that tool so that future integration processes are much smoother and harmonious.
