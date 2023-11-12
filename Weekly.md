@@ -390,3 +390,36 @@ This week, I will help with the integration with the team and check the last det
 
 #### Is there some obstacle in the way?
 Time is the main obstacle, but I hope to finish all in a good way.
+
+## Week October 17 - October 22
+
+#### What did I do last week?
+The past week was recess week, so i do not develop any new funcionality. Despite that, i finish all my tasks.
+
+#### What am I going to do this week?
+I'll start the improvement of the performance in the module of analytics, correct some little mistakes and help with the deliverable.
+
+#### Is there some obstacle in the way?
+The biggest obstacle will be time. Having other academic commitments, the most challenging thing will be creating a schedule where I can fulfill all my responsibilities in the best way possible.
+
+## Week October 23 - October 29
+
+#### What did I do last week?
+During the past week, I correct the labels mistake of the "space_id" and reduce complexity in the code.
+
+#### What am I going to do this week?
+I'll finish the PDF reports and the performance upgrades, the last week i worked the most, so this will be an easily week. 
+
+#### Is there some obstacle in the way?
+I don't see any obstacle in the way.
+
+## Week October 30 - November 5
+
+#### What did I do last week?
+During the past week, I finish with the performance upgrading, the analytics module reduce the time in six seconds (now takes just 2.6 seconds. Before almost 8 seconds)
+
+#### What am I going to do this week?
+I'll test and integrate with my team. Also we are going to finish the deliverable.
+
+#### Is there some obstacle in the way?
+I don't see any obstacle in the way. We almost got it!!!
